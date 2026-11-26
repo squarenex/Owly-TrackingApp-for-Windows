@@ -1,9 +1,15 @@
 {
-  "updated_at": "2026-11-04T12:14:46+00:00",
+  "updated_at": "2026-11-26T08:16:32+00:00",
   "platforms": {
     "windows": {
-      "latest": "3.3",
+      "latest": "3.4",
       "versions": [
+        {
+          "version": "3.4",
+          "published_at": "2026-11-26T08:16:31+00:00",
+          "zip": "Owly-Windows-Setup-3.4.zip",
+          "exe": "Owly-Windows-Setup-3.4.exe"
+        },
         {
           "version": "3.3",
           "published_at": "2026-11-04T12:14:45+00:00",
